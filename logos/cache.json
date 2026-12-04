@@ -696,7 +696,7 @@
   "name": "Club Temptation"
  },
  "TerminusEvent": {
-  "checked": 1796126345.219628,
+  "checked": 1796403706.4359229,
   "guild": "905456179076022352",
   "icon": "7630fef04b3a2d8cea77050c0736720c",
   "name": "Terminus"
@@ -870,9 +870,9 @@
   "name": "CASTLE SAKURA"
  },
  "Z9C6nQnXa2": {
-  "checked": 1796126346.4803605,
+  "checked": 1796403707.8574185,
   "guild": "1343621831999094794",
-  "icon": "efc1781f76098819ffd583dc3bc8cfcc",
+  "icon": "b20a327b6024b0084975d333bd71a66c",
   "name": "Divine Serenity"
  },
  "zduksWKb5k": {
@@ -894,13 +894,13 @@
   "name": "Box 5"
  },
  "abyssvr": {
-  "checked": 1796126343.4370646,
+  "checked": 1796403702.7274776,
   "guild": "1366073841302114345",
   "icon": "a_6b3ccc278abd36ec4269aea56ba755c0",
   "name": "ABYSS"
  },
  "ClubGlitch": {
-  "checked": 1796126344.041127,
+  "checked": 1796403703.5237305,
   "guild": "419328415687245825",
   "icon": "a_fc1d42f642f3a298a1376ec867cc53be",
   "name": "Glitch"
@@ -972,13 +972,13 @@
   "dead": 404
  },
  "PCDR5TXcX9": {
-  "checked": 1796126344.643053,
+  "checked": 1796403705.4509494,
   "guild": "1341486757522440205",
   "icon": "ce0eb9cd3f45f9e332e83bcef5d5ac00",
   "name": "Club Midnight Constellation"
  },
  "YyfeC82Xfx": {
-  "checked": 1796126345.8446324,
+  "checked": 1796403707.1285353,
   "guild": "1507887934408491150",
   "icon": "1d22271b62ec51e5764fe76bceee3e82",
   "name": "Iridescence"
@@ -1012,5 +1012,11 @@
   "guild": "1087816713988477098",
   "icon": "eb637cc927bf534c9f0e73fad7f4ee2f",
   "name": "\ud800\udf01\ud800\udf00\ud800\udf14\ud800\udf09\ud800\udf0b\ud800\udf09\ud800\udf14\ud800\udf0a VR"
+ },
+ "kTvfCZBUm6": {
+  "checked": 1796403704.4562523,
+  "guild": "1366072644796944546",
+  "icon": "3a311b85bdb7f605cc2686a10b3dccdc",
+  "name": "CRIMSON VEIL"
  }
 }
