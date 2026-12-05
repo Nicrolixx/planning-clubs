@@ -147,7 +147,7 @@
 6|00:00|120|H|#9d7aa8|Shadow|discord.gg/xcQUWeek6j|135
 6|00:00|60|B|#d9d4df|The Koncert|discord.gg/cnyHxSqa9U|31
 6|01:00|60|H|#ecbb71|Bewitched|discord.gg/bewitchedvr|17
-6|01:00|60|B|#ea9ac7|CASTLE SAKURA|discord.gg/yx3spg259W|146
+6|01:00|60|H|#ea9ac7|CASTLE SAKURA|discord.gg/yx3spg259W|146
 6|01:00|60|H|#dcc15e|Glitch|discord.gg/ClubGlitch|24
 6|01:00|60|H|#cc5a4d|The Ninth Room|discord.gg/WAJv7RvjAF|129
 6|01:30|60|V|#ef6d43|Luxe Nova|discord.gg/luxe-nova|75
