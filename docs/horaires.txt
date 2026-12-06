@@ -162,7 +162,6 @@
 6|03:00|90|H|#2f9a82|Crystal Rose|discord.gg/7TfaWTT|4
 6|03:00|30|H|#ec6d36|Faerun|discord.gg/faerunvr|48
 6|03:00|60|H|#ef6d43|Luxe Nova|discord.gg/luxe-nova|75
-6|03:00|60|H|#feb4f1|Playhouse|discord.gg/QVYmrZfhFC|101
 6|03:30|60|M|#d9caa6|Moon Star|discord.gg/YsTF4vKyKZ|143
 6|04:00|60|H|#55ff1a|Amarok|discord.gg/amarok|10
 6|04:00|60|B|#faf5f2|Avinity|discord.gg/avinityvr|12
@@ -170,6 +169,7 @@
 6|04:00|60|M|#a960cc|Femboy Host Club|discord.gg/XTqXt3QXSZ|138
 6|04:00|60|H|#faf49b|Lunaria|discord.gg/clublunaria|26
 6|04:00|60|H|#5173d6|Midnight Constellation|discord.gg/PCDR5TXcX9|84
+6|04:00|60|H|#feb4f1|Playhouse|discord.gg/QVYmrZfhFC|101
 6|04:00|60|H|#fbe971|Virtual Pantheon|discord.gg/virtualpantheon|125
 6|04:30|60|B|#34e21a|CarnEvil|discord.gg/clubcarnevil|21
 6|04:30|60|M|#4d77a5|Drifters|discord.gg/RaYCKAY6QH|104
